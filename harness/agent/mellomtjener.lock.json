@@ -1,0 +1,7 @@
+{
+ "bilde": "nortrebenk-p2/mellomtjener:v1.1",
+ "id": "sha256:e3d078d95cf3f364722608b08fe8752e45c956c082888986123cdbcdfeae16bf",
+ "mellomtjener_py_sha256": "6fe481a436dbe22ef09c26475e2ff62d972e9385708453e2038a061234c5dce1",
+ "basebilde": "node@sha256:9d266751ca3d7fdbe651c878ffd5ad0a42fed49a18c283509267c97f025b7496",
+ "bygget_utc": "2026-11-21T13:30:48Z"
+}
