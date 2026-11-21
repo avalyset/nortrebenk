@@ -14,3 +14,6 @@ Ideas are recorded here and are not carried out in v1.0.
 - Hugging Face.
 - Leaderboard.
 - Codex and other vendors as arms.
+- v1.1 is designed in NTB-0015–NTB-0017 (drafts, not frozen).
+- The base images, the proxy image and container, and the Docker network are needed in v1.1 (corrects HANDOVER v3).
+- A private holdout of new tasks from the agencies' repositories, for paid measurements, outside v1.1.
