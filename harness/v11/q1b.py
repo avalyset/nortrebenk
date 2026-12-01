@@ -146,11 +146,10 @@ def skriverfase(ut, o, brukt):
             raise Stopp(f"{oid}: selvtesten for skriverbildet feilet: {st['linjer'][-3:]}")
         repo = skriver.repo_fra_bilde(skriver.skriverbilde_navn(r), r["repo"].split("/")[-1])
         wt = pathlib.Path(o.wt_rot) / r["id"]
-        base = skriver.repo_fra_worktree(wt, r["base_sha"], uten_ignorerte=True)
-        utelatt = skriver.ignorerte_sporede(wt)
+        base, utelatt, endret = skriver.repo_som_instansbildet(wt, r["base_sha"])
 
         def før_kall(prompt):
-            ik = skriver.innpakningskontroll(r, prompt, kontekst, repo, base, utelatt)
+            ik = skriver.innpakningskontroll(r, prompt, kontekst, repo, base, utelatt, endret)
             skriv_jl(ut / "innpakning.jsonl", ik)
             if not ik["bestatt"]:
                 raise Stopp(f"{oid}: innpakningskontrollen feilet: "
