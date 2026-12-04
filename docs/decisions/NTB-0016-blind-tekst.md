@@ -2,7 +2,7 @@
 # NTB-0016: How the blind text is written
 
 - Status: adopted 2026-11-21 (locked after Q0; preregistration not yet frozen)
-- Changed 2026-12-01 (Q1B): gpt-6.1-sol is removed as a rater. The rubric uses claude-sonnet-5-5 and gemini-3.5-flash-lite. The OpenAI account was not funded for Q1B.
+- Changed 2026-12-01 (Q1B; wording 2026-12-04): gpt-6.1-sol was not used in v1.1 for budget reasons. The rubric is descriptive and has two raters from two vendors, claude-sonnet-5-5 and gemini-3.5-flash-lite.
 
 ## Context
 
@@ -42,7 +42,7 @@ Descriptive count (NTB-0015): how many of the 14 Q0 names, and of the changed si
 
 Rubric:
 
-- The NTB-0004 check runs on N1, N2 and N4, descriptively, with two of the three v1.0 raters: claude-sonnet-5-5 and gemini-3.5-flash-lite. All three v1.0 raters were listed on 2026-11-21; gpt-6.1-sol was removed on 2026-12-01 (see Status).
+- The NTB-0004 check runs on N1, N2 and N4, descriptively, with two of the three v1.0 raters: claude-sonnet-5-5 and gemini-3.5-flash-lite. All three v1.0 raters were listed on 2026-11-21; gpt-6.1-sol was not used in v1.1 (see Status).
 - The Google project is now on a paid tier (AVVIK.md no. 4).
 - The levels follow SWE-bench Verified, from «0: The issue is well-specified and it is clear what is required for a successful solution.» to «3: It is almost impossible to understand what you are being asked to do without further information.»
 
