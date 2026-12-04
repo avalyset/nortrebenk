@@ -1,0 +1,3 @@
+10.5281/zenodo.24819866
+https://doi.org/10.5281/zenodo.24819866
+concept record 24304902; published 2026-12-04; git tag prereg-v1.1 (1bbfee7a, commit 3921af8); files: nortrebenk_prereg-v1.1_2026-12-04.tar.gz (md5 50170af5f688c8d3cb7200e4306a0707), PREREG-v1.1.md (md5 2c172e56bbd67607265000b42cd60fd9), n2_sha256.txt (md5 94d0e86b9863d8b068cae2b81ddd781a), and the three .ots proofs
