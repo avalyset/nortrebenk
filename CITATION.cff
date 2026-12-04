@@ -11,6 +11,7 @@ authors:
     orcid: "https://orcid.org/0009-0001-9188-6788"
     affiliation: "EcoDeco AS"
 license:
+  - AGPL-3.0-or-later
   - MIT
   - CC-BY-4.0
 keywords:

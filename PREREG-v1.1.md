@@ -1,7 +1,9 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
-# Preregistration, nortrebenk v1.1 (DRAFT, not frozen)
+# Preregistration, nortrebenk v1.1
 
-Status: draft, 2026-12-04 (Q1D), built from NTB-0015, NTB-0016 and NTB-0017 on the branch `v1.1-design`. Not frozen, not deposited.
+Status: frozen 2026-12-04 at git tag `prereg-v1.1` on the branch `v1.1-design`, built from NTB-0015, NTB-0016 and NTB-0017. Deposited as a new version under the concept DOI 10.5281/zenodo.24304902. No study run was made before this text was frozen.
+
+Licence: this text CC BY 4.0. Code added in v1.1, among it `harness/v11/analyse.py` and `harness/v11/kjor_v11.py`, AGPL-3.0-or-later with a commercial licence as an addition; v1.0 code MIT (`LICENSE`).
 
 ## What exists already
 
