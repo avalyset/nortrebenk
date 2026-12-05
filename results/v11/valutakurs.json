@@ -1,0 +1,8 @@
+{
+ "serie": "EXR/B.USD.NOK.SP",
+ "enhet": "NOK per USD",
+ "dato": "2026-12-04",
+ "kurs": 9.9514,
+ "url": "https://data.norges-bank.no/api/data/EXR/B.USD.NOK.SP?format=sdmx-json&startPeriod=2026-11-28&endPeriod=2026-12-05",
+ "hentet_utc": "2026-12-05T06:44:12Z"
+}
