@@ -1,6 +1,6 @@
 Licences for nortrebenk
 
-Code added in v1.1 (files with the header «SPDX-License-Identifier: AGPL-3.0-or-later», among them harness/v11/ and tests/test_v11*.py): GNU Affero General Public License v3.0 or later. Full text: LICENSES/AGPL-3.0-or-later.txt. For uses that are not compatible with the AGPL, the rights holder offers a commercial licence (COMMERCIAL-LICENSE.md).
+Code added in v1.1 (files with the header «SPDX-License-Identifier: AGPL-3.0-or-later», among them harness/v11/ and tests/test_v11*.py): GNU Affero General Public License v3.0 or later, with a commercial licence available as an alternative for uses that are not compatible with the AGPL (COMMERCIAL-LICENSE.md). Full text: LICENSES/AGPL-3.0-or-later.txt.
 
 Code from v1.0 (harness/, src/, analysis/ and tests/, apart from the files above), also where v1.1 changed it (harness/agent/kjor_agent.py): MIT License. Full text: LICENSES/MIT.txt.
 
