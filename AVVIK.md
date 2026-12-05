@@ -52,7 +52,7 @@ The cross-check on linux/amd64 through the unchanged Multi-SWE-bench harness (NT
 
 ## v1.1
 
-The v1.1 entries concern the preregistration at git tag `prereg-v1.1` (PREREG-v1.1.md). The locked files (`harness/v11/analyse.py`, `harness/v11/kjor_v11.py`, `harness/v11/prompt_skriver.txt`, `mellomtjener.py`) are unchanged since the tag; `git diff prereg-v1.1` shows changes only in files added after the freeze.
+The v1.1 entries concern the preregistration at git tag `prereg-v1.1` (PREREG-v1.1.md). The locked files (`harness/v11/analyse.py`, `harness/v11/kjor_v11.py`, `harness/v11/prompt_skriver.txt`, `mellomtjener.py`) are unchanged since the tag. `git diff prereg-v1.1` shows no change under `harness/`; the changes are documents, metadata, the timestamp proofs and the new v1.1 run and result files.
 
 ## 13. Disk-space hook between runs in v1.1 (2026-12-04)
 
@@ -60,7 +60,7 @@ The runner already calls an optional command, set by the environment variable `N
 
 ## 14. Cost-cap watchdog during v1.1 Q3 (2026-12-04)
 
-A script outside the repository watched the run file during Q3 and would have stopped the runner if the sum of `total_cost_usd` exceeded 33.5 USD, below the cap of 35 USD. It reported when the runner ended. It never intervened; the total was 23.840678 USD. The registered runner code was not changed.
+A script outside the repository watched the run file during Q3 and would have stopped the runner if the sum of `total_cost_usd` came close to the study's cost cap. It reported when the runner ended. It never intervened; the total was 23.840678 USD. The registered runner code was not changed.
 
 ## 15. Cost in NOK in v1.1 (2026-12-05)
 
